@@ -1,21 +1,19 @@
-
-// Quiz questions array
 const quizQuestions = [
     {
-        question: "What is the capital of France?",
-        answer: "paris"
+        question: "What is the capital of India?",
+        answer: "delhi"
     },
     {
-        question: "Which planet is known as the Red Planet?",
-        answer: "mars"
+        question: "Which planet is known as the Blue Planet?",
+        answer: "earth"
     },
     {
         question: "What is 5 + 7?",
         answer: "12"
     },
     {
-        question: "Who is the President of Russia?",
-        answer: "vladimir putin"
+        question: "Who is the Cm of Delhi?",
+        answer: "rekha gupta"
     },
     {
         question: "Which language is used for web development?",
@@ -23,21 +21,16 @@ const quizQuestions = [
     }
 ];
 
-// Function to run the quiz
 function runQuiz() {
 
     let score = 0;
 
-    // Loop through all questions
     for (let i = 0; i < quizQuestions.length; i++) {
 
-        // Ask question from user
         let userAnswer = prompt(quizQuestions[i].question);
 
-        // Convert answer into lowercase and remove spaces
         userAnswer = userAnswer.toLowerCase().trim();
 
-        // Check answer
         if (userAnswer === quizQuestions[i].answer) {
             alert("Correct!");
             score++;
@@ -47,9 +40,7 @@ function runQuiz() {
         }
     }
 
-    // Show final score
-    alert("Quiz Over! Your final score is " + score + " out of " + quizQuestions.length);
+    alert("Quiz game is Over! Your final score is " + score + " out of " + quizQuestions.length);
 }
 
-// Start the quiz
 runQuiz();
